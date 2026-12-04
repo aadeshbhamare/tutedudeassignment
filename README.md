@@ -220,22 +220,22 @@ This project contains two Python programs that perform **two tasks**:
 **OR** run using terminal:
 
 ```bash
-python "task1(tutedude).py"
+python "assignment4(tutedude).py"
 ```
 
 ```bash
-python "task2(tutedude).py"
+python "assignment4(tutedude)1.py"
 ```
 
 ## Output
 
 ### Task 1: Read a File and Handle Errors
 
-![Assignment 4 Task 1 Output](assignment4task1.png)
+![Assignment 4 Task 1 Output](assignment4tutedude.png)
 
 ### Task 2: Write and Append Data to a File
 
-![Assignment 4 Task 2 Output](assignment4task2.png)
+![Assignment 4 Task 2 Output](assignment4_1.png)
 
 ---
 
