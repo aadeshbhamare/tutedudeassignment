@@ -10,8 +10,8 @@
 
 This project contains a single Python program that performs **two tasks**:
 
-1. **Task 1:** Arithmetic operations on two numbers (input by user)
-2. **Task 2:** String concatenation to create a personalized greeting (input by user)
+1. **Task 1:** Arithmetic operations on two numbers (input by user).
+2. **Task 2:** String concatenation to create a personalized greeting (input by user).
 
 ## Tasks Performed
 
@@ -138,7 +138,6 @@ This project contains a single Python program that performs **two tasks**:
 
 * Accepts a number from the user.
 * Calculates:
-
   * Square Root
   * Natural Logarithm (Base *e*)
   * Sine (in radians)
@@ -175,6 +174,7 @@ python assignment3(tutedude).py
 
 ![Assignment 3 Task 2 Output](as3.1.png)
 
+---
 
 # Assignment 4: Files, Exceptions, and Errors in Python
 
@@ -239,4 +239,66 @@ python "assignment4(tutedude)1.py"
 
 ---
 
+# Assignment 5: Data Structures and Strings in Python
 
+## Project Description
+
+This project contains two Python programs that perform **two tasks**:
+
+1. **Task 1:** Create a Dictionary of Student Marks.
+2. **Task 2:** Demonstrate List Slicing.
+
+## Tasks Performed
+
+### Task 1: Create a Dictionary of Student Marks
+
+* Creates a dictionary where student names are keys and marks are values.
+* Accepts a student's name as input from the user.
+* Uses case-insensitive searching to find student names.
+* Displays the corresponding marks if the student exists in the dictionary.
+* Displays an appropriate message if the student is not found.
+* Uses a `while` loop to continuously accept student names.
+* Terminates the program when the user enters `stop`.
+
+### Task 2: Demonstrate List Slicing
+
+* Creates a list of numbers from 1 to 10.
+* Extracts the first five elements from the list using list slicing.
+* Reverses the extracted elements using slicing.
+* Prints both the extracted list and the reversed list.
+
+## Files Included
+
+* `assignment5(tutedude)task1.py` – Contains Task 1 (Dictionary of Student Marks).
+* `assignment5(tutedude)task2.py` – Contains Task 2 (List Slicing).
+
+## Technology Used
+
+* Programming Language: Python 3
+* IDE: PyCharm
+
+## How to Run the Program
+
+1. Open the project in **PyCharm**.
+2. Open the file `assignment5(tutedude)task1.py` or `assignment5(tutedude)task2.py`.
+3. Click **Run**.
+
+**OR** run using terminal:
+
+```bash
+python "assignment5(tutedude)task1.py"
+```
+
+```bash
+python "assignment5(tutedude)task2.py"
+```
+
+## Output
+
+### Task 1: Create a Dictionary of Student Marks
+
+![Assignment 5 Task 1 Output](assignment5t1.png)
+
+### Task 2: Demonstrate List Slicing
+
+![Assignment 5 Task 2 Output](assignment5t2.png)
